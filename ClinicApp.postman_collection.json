@@ -1,0 +1,80 @@
+{
+	"info": {
+		"_postman_id": "72f4be37-dbf2-493b-b162-84a961e0fb53",
+		"name": "ClinicApp",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "33198032",
+		"_collection_link": "https://www.postman.com/mm0000-2972/workspace/test-apis-for-group/collection/33198032-72f4be37-dbf2-493b-b162-84a961e0fb53?action=share&source=collection_link&creator=33198032"
+	},
+	"item": [
+		{
+			"name": "register",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "6|pGFGSvrU5l8R6BBYf9PLQDQI4BUTgfnAMRXXNvZce6b583c4",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "name",
+							"value": "selma",
+							"type": "text"
+						},
+						{
+							"key": "email",
+							"value": "selma99@gmail.com",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "12345678",
+							"type": "text"
+						},
+						{
+							"key": "password_confirmation",
+							"value": "12345678",
+							"type": "text"
+						},
+						{
+							"key": "phone",
+							"value": "0123767575",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/register",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"register"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
